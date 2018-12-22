@@ -1,4 +1,4 @@
-Mangalam Dangalam is Sab Tv Indian serial produced by Ashvini Yardi's Viniyard Films. This romantic and comedy serial was aired by the Sab Tv on 13th November 2018. Senior actor Manoj Joshi has to be seen in an interesting ‘tashan’ between the father-in-law and son-in-law. The ‘jugal bandi’ that usually is shown between the mother-in-law and daughter-in-law on Sab TV has been reversed and the men are in action here.
+[Mangalam Dangalam](http://mangalamdangalamepisode.com/) is Sab Tv Indian serial produced by Ashvini Yardi's Viniyard Films. This romantic and comedy serial was aired by the Sab Tv on 13th November 2018. Senior actor Manoj Joshi has to be seen in an interesting ‘tashan’ between the father-in-law and son-in-law. The ‘jugal bandi’ that usually is shown between the mother-in-law and daughter-in-law on Sab TV has been reversed and the men are in action here.
 
 
 Contents
